@@ -24,7 +24,7 @@ function App() {
 
       <Footer navigation={navigation} />
 
-      <StickyCallButton phoneNumber="" label="Call Us" />
+      <StickyCallButton phoneNumber="9664788582" label="Call Us" />
     </div>
   );
 }

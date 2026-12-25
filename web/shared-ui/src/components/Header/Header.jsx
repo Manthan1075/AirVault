@@ -57,7 +57,6 @@ function Header({
         value={searchValue}
         onChange={(event) => setSearchValue(event.target.value)}
         placeholder={searchPlaceholder}
-        startIcon={<SearchIcon sx={{ fontSize: 18 }} />}
         fullWidth
         size="small"
       />

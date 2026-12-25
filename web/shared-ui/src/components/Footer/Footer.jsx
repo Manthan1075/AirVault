@@ -12,7 +12,7 @@ function Footer({
   navigation = defaultNavigation,
   businessName = "Advanced Air Parts Pty Ltd",
   address = "Guildford, NSW 2161, Australia",
-  abn = "",
+  abn = "47 646 966 967",
   copyrightName = "AirVault",
 }) {
   const currentYear = new Date().getFullYear();

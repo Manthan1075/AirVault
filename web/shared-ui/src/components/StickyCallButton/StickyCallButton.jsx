@@ -1,7 +1,7 @@
 import PhoneIcon from "@mui/icons-material/Phone";
 
 function StickyCallButton({
-  phoneNumber,
+  phoneNumber = "",
   label = "Call Us",
   position = "bottom-right",
   showLabel = true,
