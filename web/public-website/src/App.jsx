@@ -1,8 +1,28 @@
+import { Header, Footer, StickyCallButton } from "../../shared-ui/src";
+
 function App() {
+  const navigation = [
+    { label: "Home", href: "/" },
+    { label: "Products", href: "/products" },
+    { label: "Categories", href: "/categories" },
+    { label: "About", href: "/about" },
+    { label: "Contact", href: "/contact" },
+  ];
+
   return (
-    <>
-      <h3 className="bg-red-600">Developer</h3>
-    </>
+    <div className="flex min-h-screen flex-col bg-white">
+      <Header navigation={navigation} />
+
+      <main className="flex-1">
+        <h3 className="text-2xl font-semibold text-center">
+          AirVault - Public Website
+        </h3>
+      </main>
+
+      <Footer navigation={navigation} />
+
+      <StickyCallButton phoneNumber="" label="Call Us" />
+    </div>
   );
 }
 
